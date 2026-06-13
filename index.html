@@ -4,11 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Finace Tracker</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 
 </head>
 <body>
+
+    <!-- Header and Button-->
+    <div class="header-container">
+        <h3 id="h31">Catagories</h3>
+        <button type="button">+ Add Catagory</button>
+    </div>
+
+    <!--Grid-->
+    <div class="catagory-grid"></div>
+
+  <!-- Popup modal -->
+    <div class="modal-overlay">
+        <div class="modal">
+        <input type="text" id="emoji" placeholder="Emoji (e.g. 🍔)" maxlength="3">
+        <input type="text" id="name" placeholder="Catagory name">
+        <div>
+            <button type="button" id="cancle-btn">Cancle</button>
+            <button type="button" id="add-btn">Add</button>
+        </div>
+        </div>
+    </div>
+
+
+
+    
     
 </body>
 </html>
